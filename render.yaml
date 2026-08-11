@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: sunfreight-dashboard
+    runtime: node
+    plan: starter
+    buildCommand: npm run install:all && npm run build
+    startCommand: npm start --prefix server
+    envVars:
+      - key: DB_PATH
+        value: /var/data/data.sqlite3
+      - key: NODE_VERSION
+        value: 22.22.2
+    disk:
+      name: sunfreight-data
+      mountPath: /var/data
+      sizeGB: 1

@@ -51,7 +51,21 @@ npm run dev:server     # cửa sổ dòng lệnh 1 — API tại :4000
 npm run dev:client     # cửa sổ dòng lệnh 2 — giao diện dev tại :5173 (tự proxy /api sang :4000)
 ```
 
-## Triển khai cho cả team dùng chung
+## Triển khai nhanh nhất (không cần biết code)
+
+Repo có sẵn file `render.yaml` để bấm 1 nút là deploy xong trên Render.com,
+tự động kèm ổ đĩa lưu trữ để dữ liệu không bị mất:
+
+1. Bấm vào link: `https://render.com/deploy?repo=https://github.com/anhntt236/sunfreight`
+2. Đăng nhập bằng tài khoản GitHub `anhntt236` (tài khoản đang chứa repo này).
+3. Render sẽ hiện sẵn cấu hình từ `render.yaml` — bấm **Apply** / **Deploy**.
+4. Vì có lưu trữ dữ liệu lâu dài, Render sẽ yêu cầu thêm phương thức thanh
+   toán cho gói **Starter** (khoảng 7 USD/tháng) — đây là khoản Render thu
+   trực tiếp qua tài khoản của bạn, không qua Claude.
+5. Đợi 3-5 phút để Render build xong, sau đó copy đường link (dạng
+   `https://sunfreight-dashboard.onrender.com`) và gửi cho cả team dùng.
+
+## Triển khai cho cả team dùng chung (các cách khác)
 
 Vì đây là 1 process Node.js đơn giản với dữ liệu lưu trong 1 file SQLite, có
 thể deploy theo vài cách:
