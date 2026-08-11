@@ -1,0 +1,13 @@
+{
+  "name": "sunfreight-sales-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bảng theo dõi tiến độ mục tiêu doanh thu & năng suất sales của Sunfreight",
+  "scripts": {
+    "install:all": "npm install --prefix client && npm install --prefix server",
+    "dev:client": "npm run dev --prefix client",
+    "dev:server": "npm run dev --prefix server",
+    "build": "npm run build --prefix client",
+    "start": "npm run build && npm start --prefix server"
+  }
+}
