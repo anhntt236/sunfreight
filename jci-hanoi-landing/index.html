@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JCI Hanoi 10th Anniversary — The Legacy Journey</title>
+  <meta name="description" content="10 YEARS. ONE LEGACY. JCI Hanoi 10th Anniversary Celebration — 15.10.2026, Hà Nội." />
+  <link rel="icon" href="data:,">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#home" class="brand">
+        <span class="brand-mark">10</span>
+        <span class="brand-text">JCI HANOI<br><small>THE LEGACY JOURNEY</small></span>
+      </a>
+      <nav class="main-nav" id="mainNav" aria-label="Điều hướng chính">
+        <!-- rendered from content.js -->
+      </nav>
+      <a href="#registration" class="btn btn-primary btn-nav-cta">ĐĂNG KÝ</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Mở menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ SECTION 01 — HERO ============ -->
+    <section id="home" class="section hero">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="hero-skyline" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <p class="eyebrow light" id="heroEyebrow"></p>
+        <h1 class="hero-headline" id="heroHeadline"></h1>
+        <p class="hero-subheadline" id="heroSubheadline"></p>
+
+        <div class="hero-copy" id="heroCopy"></div>
+
+        <div class="hero-key-statement" id="heroKeyStatement"></div>
+
+        <p class="hero-meta" id="heroMeta"></p>
+
+        <div class="hero-ctas">
+          <a href="#registration" class="btn btn-primary btn-lg" id="heroCtaPrimary"></a>
+          <a href="#legacy" class="btn btn-ghost btn-lg" id="heroCtaSecondary"></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SECTION 02 — THE LEGACY STORY ============ -->
+    <section id="legacy" class="section legacy-story">
+      <div class="container">
+        <p class="eyebrow" id="legacyEyebrow"></p>
+
+        <!-- Block A -->
+        <div class="legacy-block-a">
+          <h2 class="section-headline" id="legacyHeadlineA"></h2>
+          <div class="legacy-body" id="legacyBodyA"></div>
+          <ul class="legacy-list" id="legacyListA"></ul>
+          <div class="closing-statement">
+            <p class="closing-title" id="legacyClosingTitleA"></p>
+            <p class="closing-body" id="legacyClosingBodyA"></p>
+          </div>
+        </div>
+
+        <!-- Block B — stats -->
+        <div class="stats-grid" id="statsGrid"></div>
+
+        <!-- Block C — Past / Present / Future -->
+        <div class="journey-row" id="journeyRow"></div>
+        <p class="closing-title center" id="journeyClosing"></p>
+      </div>
+    </section>
+
+    <!-- ============ SECTION 03 — WHY YOU SHOULD BE THERE ============ -->
+    <section id="why-join" class="section why-join">
+      <div class="container">
+        <h2 class="section-headline center" id="whyHeadline"></h2>
+        <p class="section-subtitle center" id="whySubtitle"></p>
+        <div class="reasons-grid" id="reasonsGrid"></div>
+        <div class="closing-statement center" id="whyClosing"></div>
+      </div>
+    </section>
+
+    <!-- ============ SECTION 04 — THE LEGACY JOURNEY (AGENDA) ============ -->
+    <section id="agenda" class="section agenda">
+      <div class="container">
+        <h2 class="section-headline center" id="agendaHeadline"></h2>
+        <p class="section-subtitle center mono" id="agendaSubheadline"></p>
+        <div class="agenda-timeline" id="agendaTimeline"></div>
+        <div class="passport-callout" id="passportCallout"></div>
+      </div>
+    </section>
+
+    <!-- ============ SECTION 05 — ONE LEGACY. MANY STORIES. ============ -->
+    <section id="stories" class="section stories">
+      <div class="container">
+        <h2 class="section-headline center" id="storiesHeadline"></h2>
+        <p class="section-subtitle center" id="storiesSubtitle"></p>
+
+        <div class="testimonial-carousel-wrap">
+          <div class="testimonial-carousel" id="testimonialCarousel"></div>
+          <div class="carousel-dots" id="carouselDots"></div>
+        </div>
+
+        <p class="friends-title" id="friendsTitle"></p>
+        <div class="logo-strip" id="logoStrip"></div>
+      </div>
+    </section>
+
+    <!-- ============ SECTION 06 — TICKET & REGISTRATION ============ -->
+    <section id="registration" class="section registration">
+      <div class="container">
+        <h2 class="section-headline center" id="regHeadline"></h2>
+        <p class="section-subtitle center" id="regSubtitle"></p>
+
+        <div class="ticket-grid" id="ticketGrid"></div>
+        <p class="reg-note" id="regNote"></p>
+
+        <!-- ===== REGISTRATION FORM ===== -->
+        <form id="regForm" class="reg-form" novalidate>
+          <div class="reg-form-header">
+            <h3>Form đăng ký</h3>
+            <p class="mono" id="selectedTicketLabel">Chọn một hạng vé ở trên để bắt đầu, hoặc điền form dưới đây.</p>
+          </div>
+
+          <fieldset class="form-section">
+            <legend>A · Thông tin cá nhân</legend>
+            <div class="form-grid">
+              <label class="field">
+                <span>Họ và tên<span class="req">*</span></span>
+                <input type="text" name="fullName" required autocomplete="name" />
+              </label>
+              <label class="field">
+                <span>Số điện thoại<span class="req">*</span></span>
+                <input type="tel" name="phone" required autocomplete="tel" />
+              </label>
+              <label class="field">
+                <span>Email<span class="req">*</span></span>
+                <input type="email" name="email" required autocomplete="email" />
+              </label>
+              <label class="field">
+                <span>Đơn vị / Công ty</span>
+                <input type="text" name="company" />
+              </label>
+              <label class="field">
+                <span>Chức danh</span>
+                <input type="text" name="jobTitle" />
+              </label>
+            </div>
+          </fieldset>
+
+          <fieldset class="form-section">
+            <legend>B · Bạn thuộc nhóm nào?</legend>
+            <div class="radio-row">
+              <label class="radio-card">
+                <input type="radio" name="memberType" value="jci_member" required />
+                <span>JCI Member</span>
+              </label>
+              <label class="radio-card">
+                <input type="radio" name="memberType" value="non_jci_member" required />
+                <span>Non-JCI Member</span>
+              </label>
+            </div>
+            <div class="form-grid jci-fields" id="jciFields" hidden>
+              <label class="field">
+                <span>Chapter</span>
+                <input type="text" name="chapter" list="chapterList" placeholder="VD: JCI Hanoi" />
+                <datalist id="chapterList">
+                  <option value="JCI Hanoi"></option>
+                  <option value="JCI Ha Long"></option>
+                  <option value="JCI Da Nang"></option>
+                  <option value="JCI Ho Chi Minh City"></option>
+                </datalist>
+              </label>
+              <label class="field">
+                <span>Vai trò tại JCI (không bắt buộc)</span>
+                <input type="text" name="jciRole" />
+              </label>
+            </div>
+          </fieldset>
+
+          <fieldset class="form-section">
+            <legend>C · Chương trình đăng ký</legend>
+            <div class="programs-list" id="programsList"></div>
+          </fieldset>
+
+          <fieldset class="form-section">
+            <legend>D · Thông tin khác</legend>
+            <div class="form-grid">
+              <label class="field span-2">
+                <span>Yêu cầu ăn uống đặc biệt (không bắt buộc)</span>
+                <input type="text" name="dietary" />
+              </label>
+              <label class="field span-2">
+                <span>Ghi chú cho BTC (không bắt buộc)</span>
+                <textarea name="notes" rows="3"></textarea>
+              </label>
+            </div>
+          </fieldset>
+
+          <div class="total-bar">
+            <span>Tổng cộng</span>
+            <strong id="totalPrice">0 VND</strong>
+          </div>
+
+          <label class="checkbox-row confirm-checkbox">
+            <input type="checkbox" name="confirm" required />
+            <span>Tôi xác nhận các thông tin trên là chính xác và đồng ý với chính sách đăng ký của chương trình.</span>
+          </label>
+
+          <p class="form-error" id="formError" hidden></p>
+
+          <button type="submit" class="btn btn-primary btn-lg btn-submit" id="submitBtn">XÁC NHẬN THAM GIA</button>
+        </form>
+
+        <!-- ===== SUCCESS STATE ===== -->
+        <div class="success-state" id="successState" hidden>
+          <div class="success-stamp">10</div>
+          <h3 id="successTitle"></h3>
+          <p id="successBody"></p>
+          <p class="success-date" id="successDate"></p>
+          <p class="success-closing" id="successClosing"></p>
+          <button type="button" class="btn btn-ghost" id="successPaymentCta" hidden></button>
+        </div>
+
+        <!-- ===== REGISTRATION CLOSED STATE ===== -->
+        <div class="closed-state" id="closedState" hidden></div>
+      </div>
+    </section>
+
+    <!-- ============ SECTION 07 — FAQ + FINAL CTA ============ -->
+    <section id="faq" class="section faq">
+      <div class="container">
+        <h2 class="section-headline center">FAQ</h2>
+        <div class="faq-list" id="faqList"></div>
+        <p class="faq-contact" id="faqContact"></p>
+      </div>
+    </section>
+
+    <section class="section final-cta">
+      <div class="final-cta-bg" aria-hidden="true"></div>
+      <div class="container final-cta-inner">
+        <p class="eyebrow light" id="finalEyebrow"></p>
+        <h2 class="final-headline" id="finalHeadline"></h2>
+        <div class="final-body" id="finalBody"></div>
+        <div class="closing-statement light" id="finalClosing"></div>
+        <a href="#registration" class="btn btn-primary btn-lg" id="finalCtaBtn"></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <span class="brand-mark small">10</span>
+        <p class="footer-title">JCI HANOI · THE LEGACY JOURNEY</p>
+        <p class="footer-meta" id="footerMeta"></p>
+      </div>
+      <p class="footer-copy">10 YEARS. ONE LEGACY.</p>
+    </div>
+  </footer>
+
+  <!-- ============ MOBILE STICKY CTA ============ -->
+  <div class="sticky-cta" id="stickyCta">
+    <a href="#registration" class="btn btn-primary btn-block">ĐĂNG KÝ THAM DỰ</a>
+  </div>
+
+  <script src="content.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
